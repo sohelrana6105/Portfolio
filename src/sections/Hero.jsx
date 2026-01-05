@@ -1,19 +1,15 @@
-import React from "react";
 import { motion } from "framer-motion";
-import { Typewriter } from "react-simple-typewriter";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { Typewriter } from "react-simple-typewriter";
 
 export default function Hero() {
   return (
-    <div className="min-h-screen flex items-center justify-center ">
-      <section
-        id="home"
-        className="max-w-7xl w-full mx-auto  px-4 sm:px-6 lg:px-10 xl:px-0   flex flex-col-reverse md:flex-col lg:flex-row lg:items-center justify-center gap-10"
-      >
+    <div id="home" className=" min-h-screen flex items-center justify-center ">
+      <section className="max-w-7xl w-full mx-auto  px-4 sm:px-6 lg:px-10 xl:px-0   flex flex-col-reverse md:flex-col lg:flex-row lg:items-center justify-center gap-10">
         {/* Text content */}
 
         <motion.div
-          className="flex-1   text-center md:text-left"
+          className="flex-1 text-center md:text-left"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}

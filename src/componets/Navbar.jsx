@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { FiMenu, FiX } from "react-icons/fi";
 import ThemeButton from "./Share/ThemeButton";
 
@@ -23,7 +23,7 @@ export default function Navbar() {
 
   return (
     <header
-      className={`dark:text-gray-200 `}
+      className={`dark:text-gray-200 relative`}
 
       // className={`
       //   fixed w-full z-30 backdrop-blur-md transition-colors duration-300
@@ -119,9 +119,18 @@ export default function Navbar() {
       </div>
 
       {/* Mobile Dropdown */}
-      {open && (
-        <div className="lg:hidden dark:bg-gray-800 border-t dark:border-gray-700 border-gray-300 shadow-2xl">
-          <div className="px-4 py-3 space-y-2 ">
+      {
+        <div
+          className={`
+    absolute top-full left-0 w-full lg:hidden
+    ${open ? "block" : "hidden"}
+    bg-white/90 dark:bg-gray-700
+    backdrop-blur-md
+    border-t dark:border-gray-700 border-gray-300
+    shadow-2xl
+  `}
+        >
+          <div className="  py-3 space-y-2 ">
             {navLinks.map((link) => (
               <div>
                 <button
@@ -135,7 +144,7 @@ export default function Navbar() {
                   //  hover:shadow-lg hover:shadow-indigo-300/50
                   //  active:scale-95"
 
-                  className="w-full text-left px-4 py-2 text-slate-700 dark:text-slate-200 font-medium rounded-xl
+                  className="inline-block w-full text-left px-6 py-2 text-slate-700 dark:text-slate-200 font-medium rounded-xl
            transition-all duration-300 ease-in-out
            hover:text-white hover:bg-gradient-to-r hover:from-indigo-500 hover:to-sky-500
            hover:shadow-lg hover:shadow-indigo-300/50
@@ -146,7 +155,7 @@ export default function Navbar() {
               </div>
             ))}
 
-            <div className="flex items-center space-x-4 pt-2">
+            <div className="pr-6 flex items-center space-x-4 pt-2">
               <a
                 href="https://drive.google.com/file/d/150NEF9U1wTMZZsB8ILeXwTf3gbLrXwWw/view?usp=sharing"
                 download
@@ -166,7 +175,7 @@ export default function Navbar() {
             </div>
           </div>
         </div>
-      )}
+      }
     </header>
   );
 }

@@ -20,19 +20,3 @@
   --button-bg: var(--accent-color);
   --button-hover-bg: #0284c7;
 }
-
-/* Use variables throughout the project */
-/* body {
-  background-color: var(--bg-primary);
-  color: var(--text-primary);
-} */
-
-/* Example for buttons */
-/* .button {
-  background-color: var(--button-bg);
-  color: white;
-} */
-
-/* .button:hover {
-  background-color: var(--button-hover-bg);
-} */
