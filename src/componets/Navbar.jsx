@@ -124,7 +124,7 @@ export default function Navbar() {
           className={`
     absolute top-full left-0 w-full lg:hidden
     ${open ? "block" : "hidden"}
-    bg-white/90 dark:bg-gray-700
+    bg-white/90 dark:bg-gray-800
     backdrop-blur-md
     border-t dark:border-gray-700 border-gray-300
     shadow-2xl
